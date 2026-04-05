@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HouseAgent247</title>
+<link rel="stylesheet" href="form.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<!-- LEFT -->
+<div class="left"></div>
+
+<!-- RIGHT -->
+<div class="right">
+  <div class="container">
+
+    <h2 id="title">Login</h2>
+
+    <!-- NAME -->
+    <input type="text" id="name" placeholder="Full Name" style="display:none;">
+
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <!-- FORGOT PASSWORD -->
+    <div class="forgot" id="forgotText" onclick="forgotPassword()">
+      Forgot Password?
+    </div>
+
+    <!-- ROLE SELECT -->
+    <div class="role-select" id="roleSelect">
+      <div class="role active" onclick="selectRole('user')" id="userRole">👤 Renter</div>
+      <div class="role" onclick="selectRole('agent')" id="agentRole">🧑‍💼 Agent</div>
+    </div>
+
+    <button onclick="submitForm()" id="btn">Login</button>
+
+    <p class="toggle" onclick="toggleForm()" id="toggleText">
+      Don't have an account? Sign up
+    </p>
+
+  </div>
+</div>
+
+<script>
+
+let isLogin = true;
+let selectedRole = "user";
+
+/* TOGGLE */
+function toggleForm() {
+  isLogin = !isLogin;
+
+  document.getElementById("title").innerText = isLogin ? "Login" : "Sign Up";
+  document.getElementById("btn").innerText = isLogin ? "Login" : "Create Account";
+
+  document.getElementById("toggleText").innerText =
+    isLogin ? "Don't have an account? Sign up" : "Already have an account? Login";
+
+  document.getElementById("name").style.display = isLogin ? "none" : "block";
+  document.getElementById("roleSelect").style.display = isLogin ? "none" : "flex";
+  document.getElementById("forgotText").style.display = isLogin ? "block" : "none";
+}
+
+/* ROLE SELECT */
+function selectRole(role) {
+  selectedRole = role;
+
+  document.getElementById("userRole").classList.remove("active");
+  document.getElementById("agentRole").classList.remove("active");
+
+  if (role === "agent") {
+    document.getElementById("agentRole").classList.add("active");
+  } else {
+    document.getElementById("userRole").classList.add("active");
+  }
+}
+
+/* FORGOT PASSWORD */
+function forgotPassword() {
+  const email = prompt("Enter your email to reset password:");
+
+  if (email) {
+    alert("Password reset link sent to " + email);
+  }
+}
+
+/* SUBMIT */
+function submitForm() {
+
+  if (isLogin) {
+    window.location.href = "browse.html";
+  } else {
+    if (selectedRole === "agent") {
+      window.location.href = "agent-dashboard.html";
+    } else {
+      window.location.href = "browse.html";
+    }
+  }
+}
+
+</script>
+
+</body>
+</html>

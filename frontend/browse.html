@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse Houses - HouseAgent247</title>
+<link rel="stylesheet" href="browse.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">House<span>Agent247</span></div>
+</div>
+
+<!-- SEARCH -->
+<div class="search-section">
+  <div class="search-bar">
+    <input type="text" placeholder="Enter location (e.g Lagos, Lekki)">
+    <input type="text" placeholder="Max price">
+    <button>Search</button>
+  </div>
+</div>
+
+<!-- LISTINGS -->
+<div class="container">
+  <div class="grid">
+
+    <!-- REPEATABLE CARD -->
+    
+    <!-- CARD 1 -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+        <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      </div>
+      <div class="card-content">
+        <div class="price">$1200 / year</div>
+        <div class="address blur">Lekki Phase 1, Lagos</div>
+        <div class="locked">📞 Contact locked (Premium only)</div>
+        <button class="upgrade" onclick="upgrade()">Unlock Details</button>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+      </div>
+      <div class="card-content">
+        <div class="price">$1800 / year</div>
+        <div class="address blur">Ikoyi, Lagos</div>
+        <div class="locked">📞 Contact locked (Premium only)</div>
+        <button class="upgrade" onclick="upgrade()">Unlock Details</button>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d">
+        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+      </div>
+      <div class="card-content">
+        <div class="price">$950 / year</div>
+        <div class="address blur">Yaba, Lagos</div>
+        <div class="locked">📞 Contact locked (Premium only)</div>
+        <button class="upgrade" onclick="upgrade()">Unlock Details</button>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f">
+      </div>
+      <div class="card-content">
+        <div class="price">$2200 / year</div>
+        <div class="address blur">Victoria Island, Lagos</div>
+        <div class="locked">📞 Contact locked (Premium only)</div>
+        <button class="upgrade" onclick="upgrade()">Unlock Details</button>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+        <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0">
+      </div>
+      <div class="card-content">
+        <div class="price">$1400 / year</div>
+        <div class="address blur">Surulere, Lagos</div>
+        <div class="locked">📞 Contact locked (Premium only)</div>
+        <button class="upgrade" onclick="upgrade()">Unlock Details</button>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      </div>
+      <div class="card-content">
+        <div class="price">$1600 / year</div>
+        <div class="address blur">Ajah, Lagos</div>
+        <div class="locked">📞 Contact locked (Premium only)</div>
+        <button class="upgrade" onclick="upgrade()">Unlock Details</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function upgrade() {
+  alert("Upgrade to premium to unlock full address and contact details.");
+}
+</script>
+
+</body>
+</html>
